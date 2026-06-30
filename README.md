@@ -29,7 +29,7 @@
 ## 🚀 Tecnologias
 
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=html,css,js,react,java,spring,postgres,docker,git,github,vscode" />
+  <img src="https://skillicons.dev/icons?i=html,css,js,react,nodejs,java,spring,postgres,docker,git,github,vscode" />
 </p>
 
 ---
@@ -39,6 +39,7 @@
 - ☕ Java
 - 🍃 Spring Boot
 - ⚛️ React
+- 🟢 Node.js
 - 🐳 Docker
 - 🐘 PostgreSQL
 - 🔀 Git & GitHub
@@ -59,21 +60,8 @@
 
 Em breve, meus principais projetos estarão disponíveis aqui!
 
-
 ---
 
 ## 💡 Curiosidade
 
 > "Acredito que a dedicação, a prática e a aprendizagem contínua são a base para construir uma carreira sólida na tecnologia."
-
----
-
-## 📫 Contato
-
-💼 LinkedIn: https://www.linkedin.com/in/maria-eduarda-s-196bb1276/
-
-🐙 GitHub: https://github.com/MariaEduarda31s
-
----
-
-⭐ Obrigada por visitar meu perfil! Seja bem-vindo(a)! 🚀
