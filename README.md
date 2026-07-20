@@ -29,7 +29,7 @@
 ## 🚀 Tecnologias
 
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=html,css,js,react,nodejs,java,spring,postgres,docker,git,github,vscode" />
+  <img src="https://skillicons.dev/icons?i=html,css,tailwind,js,ts,react,nodejs,java,spring,postgres,docker,git,github,vscode" />
 </p>
 
 ---
@@ -39,6 +39,8 @@
 - ☕ Java
 - 🍃 Spring Boot
 - ⚛️ React
+- 🎨 Tailwind CSS
+- 📘 TypeScript
 - 🟢 Node.js
 - 🐳 Docker
 - 🐘 PostgreSQL
@@ -49,9 +51,10 @@
 ## 🎯 Objetivos
 
 - 🚀 Evoluir como Desenvolvedora Full Stack.
-- 📚 Aprender cada vez mais sobre Java e Spring Boot.
-- 💻 Desenvolver aplicações Full Stack.
+- 📚 Aprofundar meus conhecimentos em Java, Spring Boot, React e TypeScript.
+- 💻 Desenvolver aplicações Full Stack modernas e escaláveis.
 - 🔗 Criar APIs REST.
+- 🎨 Construir interfaces responsivas com Tailwind CSS.
 - 🤝 Conquistar minha primeira oportunidade na área de tecnologia.
 
 ---
